@@ -1,0 +1,7 @@
+# 员工问题智能分类系统 - 依赖文件
+# Question Classifier Requirements
+
+# 核心依赖
+matplotlib>=3.5.0
+numpy>=1.21.0
+Pillow>=9.0.0
